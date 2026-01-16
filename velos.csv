@@ -1,0 +1,8 @@
+
+id,marque,type,taille,tarif_horaire,etat,disponible
+1,Decathlon,VTC,M,5.50,bon état,0
+2,Trek,VTT,L,6.00,bon état,1
+3,Giant,Route,M,7.00,excellent,1
+4,Cannondale,Electrique,L,9.50,bon état,0
+5,BMC,Route,S,8.00,excellent,1
+
